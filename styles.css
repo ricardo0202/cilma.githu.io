@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.top {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.top h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.search-section {
+    display: grid;
+    grid-template-columns: 1fr auto auto auto;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.search-section input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.search-section button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    background: #4f46e5;
+    color: white;
+}
+
+.weather-box {
+    background: linear-gradient(135deg, #6366f1, #22d3ee);
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.weather-box h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.weather-box .temp {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.favorites {
+    margin-top: 15px;
+}
+
+.favorites ul {
+    list-style: none;
+    padding: 0;
+}
+
+.favorites li {
+    background: #f3f4f6;
+    margin-bottom: 6px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.empty {
+    text-align: center;
+    color: #777;
+}
+
+/* Modal */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+}
+
+.modal button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #ef4444;
+    color: white;
+    cursor: pointer;
+}
+
+.modal.active {
+    display: flex;
+}

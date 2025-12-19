@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima | Ricardo Maldonado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+    <header class="top">
+        <h1>☁️ Clima App</h1>
+        <p>Desarrollado por <strong>Ricardo Maldonado</strong></p>
+    </header>
+
+    <section class="search-section">
+        <input type="text" id="cityInput" placeholder="Escribe una ciudad...">
+        <button id="searchBtn">Buscar</button>
+        <button id="locationBtn">📍</button>
+        <button id="unitBtn">°C</button>
+    </section>
+
+    <section class="weather-box" id="weatherBox">
+        <p class="loading">Busca una ciudad para ver el clima</p>
+    </section>
+
+    <section class="favorites">
+        <h2>⭐ Favoritos</h2>
+        <ul id="favoritesList">
+            <li class="empty">No hay ciudades guardadas</li>
+        </ul>
+    </section>
+</div>
+
+<div class="modal" id="errorModal">
+    <div class="modal-content">
+        <h3>Error</h3>
+        <p id="errorText"></p>
+        <button id="closeModal">Cerrar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
